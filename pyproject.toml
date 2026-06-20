@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "arkus"
+version = "0.1.0"
+description = "Arkus refactored core application"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "customtkinter>=5.2.0",
+  "pillow>=10.0.0",
+  "sqlalchemy>=2.0.0",
+  "psycopg2-binary>=2.9.0",
+  "bcrypt>=4.0.0",
+  "pyjwt>=2.8.0",
+  "cryptography>=40.0.0",
+  "python-dotenv>=0.19.0",
+  "flask>=2.3.0",
+  "flask-cors>=4.0.0",
+  "flask-limiter>=3.0.0",
+  "requests>=2.31.0",
+  "openpyxl>=3.10.0",
+  "reportlab>=4.0.0",
+  "pandas>=2.0.0",
+  "python-dateutil>=2.8.0",
+  "pytz>=2023.3",
+  "python-json-logger>=2.0.0"
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+exclude = ["tests*"]

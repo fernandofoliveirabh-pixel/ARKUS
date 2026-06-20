@@ -1,0 +1,66 @@
+# Arkus - Dependências do Projeto
+
+# ===== UI Framework =====
+customtkinter>=5.2.0          # Modern Tkinter with dark mode
+pillow>=10.0.0                # Image processing
+
+# ===== Database =====
+sqlalchemy>=2.0.0             # ORM
+psycopg2-binary>=2.9.0        # PostgreSQL adapter
+
+# ===== Security =====
+bcrypt>=4.0.0                 # Password hashing
+pyjwt>=2.8.0                  # JWT tokens
+cryptography>=40.0.0          # Encryption utilities
+python-dotenv>=0.19.0         # Environment variables
+
+# ===== API Framework =====
+fastapi>=0.104.0              # Modern async web framework
+uvicorn>=0.24.0               # ASGI server for FastAPI
+pydantic>=2.4.0               # Data validation
+python-multipart>=0.0.6       # Form data support
+requests>=2.31.0              # HTTP client
+
+# ===== API Features =====
+slowapi>=0.1.8                # Rate limiting for FastAPI
+python-jose>=3.3.0            # JWT utilities
+email-validator>=2.0.0        # Email validation
+
+# ===== Data Export =====
+openpyxl>=3.0.0               # Excel export
+reportlab>=4.0.0              # PDF generation
+pandas>=2.0.0                 # Data manipulation
+pdfplumber>=0.9.0             # PDF parsing
+
+# ===== AI/NLP =====
+openai>=1.0.0                 # OpenAI API (substituir por outro LLM se preferir)
+# anthropic>=0.7.0            # Alternative: Claude API
+# huggingface-hub>=0.17.0     # Local models
+
+# ===== Speech-to-Text =====
+# speech_recognition>=3.10.0  # Speech recognition
+# google-cloud-speech>=2.20.0 # Google Cloud Speech-to-Text (opcional)
+
+# ===== OCR =====
+# pytesseract>=0.3.10         # OCR with Tesseract (requer sistema)
+# pdf2image>=1.16.2           # PDF to image converter
+
+# ===== Utilities =====
+python-dateutil>=2.8.0        # Date utilities
+pytz>=2023.3                  # Timezone support
+
+# ===== Logging =====
+python-json-logger>=2.0.0     # JSON logging
+
+# ===== Development Dependencies =====
+# Uncomment para desenvolvimento
+# pytest>=7.4.0               # Test framework
+# pytest-cov>=4.1.0           # Coverage
+# pytest-mock>=3.11.0         # Mocking
+# pytest-asyncio>=0.21.0      # Async test support
+# black>=23.0.0               # Code formatter
+# flake8>=6.0.0               # Linter
+# mypy>=1.4.0                 # Type checking
+# isort>=5.12.0               # Import sorting
+# httpx>=0.24.0               # Async HTTP client for testing
+
